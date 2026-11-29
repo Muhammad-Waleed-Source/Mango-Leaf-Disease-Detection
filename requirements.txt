@@ -1,0 +1,8 @@
+torch
+torchvision
+timm
+gradio
+pillow
+numpy
+pandas
+matplotlib

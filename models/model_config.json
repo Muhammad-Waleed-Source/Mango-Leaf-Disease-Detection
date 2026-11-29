@@ -1,0 +1,16 @@
+{
+    "model_name": "ConvNeXtV2-Tiny",
+    "model_id": "convnextv2_tiny",
+    "num_classes": 8,
+    "class_names": [
+        "Anthracnose",
+        "Bacterial Canker",
+        "Cutting Weevil",
+        "Die Back",
+        "Gall Midge",
+        "Healthy",
+        "Powdery Mildew",
+        "Sooty Mould"
+    ],
+    "best_strategy": "None (Feature Extraction)"
+}
